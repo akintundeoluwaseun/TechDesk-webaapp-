@@ -1,4 +1,4 @@
-import{c as i,y as u,z as k,j as e}from"./index-BT4pTwKX.js";import{U as f}from"./user-plus-DD9SBYsE.js";function $(r,c,a=""){const t=String(r||"").replace(/[\\/:*?"<>|]/g," ").replace(/\s+/g," ").trim().slice(0,40),s=String(c||"receipt").trim(),n=a?`-${a}`:"";return t?`${t} - ${s}${n}.pdf`:`${s}${n}.pdf`}/**
+import{c as i,y as u,z as k,j as e}from"./index-CEek8C5q.js";import{U as f}from"./user-plus-Bqk-kPM1.js";function $(r,c,a=""){const t=String(r||"").replace(/[\\/:*?"<>|]/g," ").replace(/\s+/g," ").trim().slice(0,40),s=String(c||"receipt").trim(),n=a?`-${a}`:"";return t?`${t} - ${s}${n}.pdf`:`${s}${n}.pdf`}/**
  * @license lucide-react v0.383.0 - ISC
  *
  * This source code is licensed under the ISC license.
